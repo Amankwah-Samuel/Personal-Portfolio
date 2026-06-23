@@ -15,12 +15,13 @@
 }
 
 .about .about-2 {
-  background-color:#EDEDED;
+  background-color: #ededed;
   border-radius: 20px;
   width: 100%;
   max-width: 1200px;
   padding: 20px;
   box-sizing: border-box;
+  
 }
 
 .about-sections {
@@ -54,7 +55,6 @@
   margin-bottom: 16px;
   line-height: 1.6;
   font-size: 1rem;
-  
 }
 
 .about-image {
@@ -170,4 +170,3 @@ hr::after {
 hr:hover::after {
   width: 100%;
 }
-
